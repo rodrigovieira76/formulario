@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+    margin-left: 25px;
+    margin-top: 20px;
+    background: linear-gradient(120deg, red, blue);
+    font-weight: bold;
+}
+button{
+    background-color: rgb(228, 23, 29);
+    color: black;
+    border-radius: 5px;
+    padding: 2px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: aqua;
+}
+
+h1{
+    margin-bottom: 8px;
+    margin-top: 1px;
+}
